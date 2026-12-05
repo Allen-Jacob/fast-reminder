@@ -4,6 +4,16 @@ Une app macOS pour ajouter un rappel en quelques secondes avec **⌥ Espace**, d
 
 Sans abonnement, compte, serveur ni dépendance externe. **macOS 14 minimum · Swift 6.2**.
 
+## Télécharger l’application
+
+**[Télécharger Fast Reminder pour macOS — Apple Silicon (.zip)](https://github.com/Allen-Jacob/fast-reminder/releases/latest/download/Fast-Reminder-macOS-Apple-Silicon.zip)**
+
+Décompresse le ZIP puis déplace **Fast Reminder.app** dans **Applications**. Cette version nécessite macOS 14 ou plus et un Mac avec puce Apple (M1 ou plus récente); elle ne contient pas de version Intel. Aucune compilation n’est nécessaire.
+
+L’app est signée localement et n’est pas notariée par Apple. macOS peut bloquer son ouverture. Après avoir vérifié la provenance du téléchargement, utilise **Réglages Système → Confidentialité et sécurité → Ouvrir quand même** si cette option est proposée.
+
+[Notes de version et fichiers](https://github.com/Allen-Jacob/fast-reminder/releases/latest) · [Tous mes téléchargements](https://jacoballen.ca/downloads/)
+
 ## Aperçu
 
 ### Saisie rapide en français
@@ -20,7 +30,7 @@ Le bouton **Aujourd’hui** programme la tâche sans heure précise.
 
 ## Utiliser l’app
 
-1. [Compiler le projet](#compiler-et-vérifier), puis ouvrir `dist/Fast Reminder.app`. On peut la déplacer dans Applications avant de l’utiliser au quotidien.
+1. [Télécharger l’application](#télécharger-lapplication) et l’ouvrir depuis Applications, ou [compiler le projet](#compiler-et-vérifier) puis ouvrir `dist/Fast Reminder.app`.
 2. Appuyer sur **⌥ Espace**, écrire un rappel et vérifier la date affichée.
 3. Cliquer sur la cloche dans la fenêtre de saisie pour choisir une liste (Personnel, École, etc.). Autoriser l’accès à Rappels si macOS le demande.
 4. Appuyer sur **Entrée** pour enregistrer.
