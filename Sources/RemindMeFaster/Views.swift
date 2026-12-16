@@ -128,7 +128,7 @@ struct CaptureView: View {
         let parsed = model.parse(now: now)
         GlassCard {
             VStack(spacing: 0) {
-                HStack(spacing: 15) {
+                HStack(alignment: .top, spacing: 15) {
                     Button { showingLists.toggle() } label: {
                         Image(systemName: model.saved ? "checkmark.circle" : "bell")
                             .font(.system(size: 16, weight: .regular))
@@ -144,9 +144,19 @@ struct CaptureView: View {
                     QuickEntryField(text: $model.text, enabled: !model.saving && !model.saved,
                                     submit: { model.save() },
                                     cancel: { if !model.saving { model.dismiss?() } })
-                        .frame(maxWidth: .infinity, minHeight: 32, maxHeight: 32)
+                        .frame(maxWidth: .infinity)
+                        .overlay(alignment: .topLeading) {
+                            if model.text.isEmpty {
+                                Text("Qu’as-tu à faire ?")
+                                    .font(.system(size: 25, weight: .medium))
+                                    .foregroundStyle(.tertiary)
+                                    .allowsHitTesting(false)
+                                    .accessibilityHidden(true)
+                            }
+                        }
+                        .help("Entrée pour créer · ⇧ Entrée pour un saut de ligne")
                 }
-                .padding(.horizontal, 25).frame(height: 78)
+                .padding(.horizontal, 25).padding(.vertical, 23)
                 Rectangle().fill(ink.opacity(0.08)).frame(height: 1)
                 HStack(spacing: 9) {
                     if let due = parsed.dueDate, !parsed.isAllDay {

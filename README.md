@@ -35,6 +35,8 @@ Le bouton **Aujourd’hui** programme la tâche sans heure précise.
 3. Cliquer sur la cloche dans la fenêtre de saisie pour choisir une liste (Personnel, École, etc.). Autoriser l’accès à Rappels si macOS le demande.
 4. Appuyer sur **Entrée** pour enregistrer.
 
+Les textes longs passent automatiquement à la ligne et la zone de saisie grandit jusqu’à six lignes environ, puis défile. **Majuscule + Entrée** insère un saut de ligne sans enregistrer.
+
 Pour une tâche à faire aujourd’hui, écrire son titre puis cliquer sur **Aujourd’hui** (ou **⌘ T**) : elle sera datée d’aujourd’hui, sans heure précise ni alarme ajoutée. Cliquer à nouveau pour retirer la date. Une date ou une heure écrite dans la saisie reste prioritaire sur ce choix rapide.
 
 La fenêtre utilise un verre translucide natif qui laisse apparaître l’arrière-plan, sans dégradé coloré ajouté, et suit l’apparence claire ou sombre de macOS.
